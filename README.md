@@ -4,6 +4,10 @@ Projeto apresentado no Mundo SENAI 2026 pelos alunos do curso de Informática pa
 
 Neste repositório está o projeto de portfólio do grupo sobre o evento ( `index.html`), feito em HTML e CSS com visual de videogame retrô, e o link do site que usamos na apresentação.
 
+<p align="center">
+  <a href="./index.html"><strong>🎮 ABRIR A APRESENTAÇÃO</strong></a>
+</p>
+
 ---
 
 ## 🌎 O que é o Mundo SENAI?
