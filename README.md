@@ -55,12 +55,21 @@ Como abrir
 O index.htmlé um arquivo único, com imagens e vídeos embutidos. Basta baixá-lo e abri-lo no navegador, sem instalar nada.
 
 👥 Equipe
+
 Integrante	Instagram	GitHub
+
 Eduardo	@megumi.myk	d-miyake
+
 Miguel Pereira	@miguel_09pn	M-Pereira2010
+
 Túlio	@bfr.mendesx	tulioom
+
 Nataly	@nataly._souza	AranzaNataly
+
 Ryan	—	—
+
 Thompson	—	—
+
 Gabriella	—	—
+
 Mundo SENAI 2026 · Informática para Internet · SENAI Varginha/MG Feito com HTML, CSS e muitas moedas.
