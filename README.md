@@ -87,10 +87,10 @@ O index.htmlé um arquivo único, com imagens e vídeos embutidos. Basta baixá-
 
 | Integrante | Instagram | GitHub |
 |---|---|---|
-| Eduardo | @megumi.myk | d-miyake |
-| Miguel Pereira | @miguel_09pn | M-Pereira2010 |
-| Túlio | @bfr.mendesx | tulioom |
-| Nataly | @nataly._souza | AranzaNataly |
+| Eduardo | [@megumi.myk](https://www.instagram.com/megumi.myk/) | d-miyake |
+| Miguel Pereira | [@miguel_09pn](https://www.instagram.com/miguel_09pn/) | M-Pereira2010 |
+| Túlio | [@bfr.mendesx](https://www.instagram.com/bfr.mendesx/) | tulioom |
+| Nataly | [@nataly._souza](https://www.instagram.com/nataly._souza/) | AranzaNataly |
 | Ryan | — | — |
 | Thompson | — | — |
 | Gabriella | — | — |
